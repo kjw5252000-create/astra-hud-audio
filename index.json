@@ -1,0 +1,494 @@
+{
+ "png": "s.png",
+ "magic": "AST1",
+ "width": 1024,
+ "height": 153,
+ "bytes": 406810,
+ "clips": 90,
+ "groups": [
+  "sk_arcane_B",
+  "sk_charm",
+  "sk_flame",
+  "sk_frost_A",
+  "sk_frost_B",
+  "sk_guard",
+  "sk_heal",
+  "sk_heavy",
+  "sk_holy",
+  "sk_shadow",
+  "sk_slash",
+  "sk_summon",
+  "sk_tech_A",
+  "sk_tech_B",
+  "sk_thrust",
+  "sk_thunder_A",
+  "sk_thunder_B",
+  "sk_time",
+  "ui_clue",
+  "ui_coin",
+  "ui_equip",
+  "ui_gift",
+  "ui_learn",
+  "ui_levelup",
+  "ui_oath",
+  "ui_potion",
+  "ui_select",
+  "ui_stat",
+  "ui_step",
+  "ui_tab"
+ ],
+ "f": {
+  "sk_slash_1": [
+   0,
+   3932
+  ],
+  "sk_slash_2": [
+   3932,
+   4148
+  ],
+  "sk_slash_3": [
+   8080,
+   3284
+  ],
+  "sk_thrust_1": [
+   11364,
+   3284
+  ],
+  "sk_thrust_2": [
+   14648,
+   4148
+  ],
+  "sk_thrust_3": [
+   18796,
+   3716
+  ],
+  "sk_heavy_1": [
+   22512,
+   4148
+  ],
+  "sk_heavy_2": [
+   26660,
+   5228
+  ],
+  "sk_heavy_3": [
+   31888,
+   5228
+  ],
+  "sk_flame_1": [
+   37116,
+   5660
+  ],
+  "sk_flame_2": [
+   42776,
+   6308
+  ],
+  "sk_flame_3": [
+   49084,
+   5876
+  ],
+  "sk_guard_1": [
+   54960,
+   5012
+  ],
+  "sk_guard_2": [
+   59972,
+   4364
+  ],
+  "sk_guard_3": [
+   64336,
+   3932
+  ],
+  "sk_holy_1": [
+   68268,
+   7604
+  ],
+  "sk_holy_2": [
+   75872,
+   7820
+  ],
+  "sk_holy_3": [
+   83692,
+   6308
+  ],
+  "sk_heal_1": [
+   90000,
+   6308
+  ],
+  "sk_heal_2": [
+   96308,
+   7820
+  ],
+  "sk_heal_3": [
+   104128,
+   6740
+  ],
+  "sk_summon_1": [
+   110868,
+   7820
+  ],
+  "sk_summon_2": [
+   118688,
+   6740
+  ],
+  "sk_summon_3": [
+   125428,
+   7172
+  ],
+  "sk_shadow_1": [
+   132600,
+   6740
+  ],
+  "sk_shadow_2": [
+   139340,
+   5876
+  ],
+  "sk_shadow_3": [
+   145216,
+   5660
+  ],
+  "sk_time_1": [
+   150876,
+   6092
+  ],
+  "sk_time_2": [
+   156968,
+   6956
+  ],
+  "sk_time_3": [
+   163924,
+   6524
+  ],
+  "sk_charm_1": [
+   170448,
+   5228
+  ],
+  "sk_charm_2": [
+   175676,
+   6092
+  ],
+  "sk_charm_3": [
+   181768,
+   5444
+  ],
+  "ui_tab_1": [
+   187212,
+   1556
+  ],
+  "ui_tab_2": [
+   188768,
+   1556
+  ],
+  "ui_tab_3": [
+   190324,
+   1556
+  ],
+  "ui_select_1": [
+   191880,
+   2420
+  ],
+  "ui_select_2": [
+   194300,
+   1988
+  ],
+  "ui_select_3": [
+   196288,
+   1772
+  ],
+  "ui_stat_1": [
+   198060,
+   2420
+  ],
+  "ui_stat_2": [
+   200480,
+   2420
+  ],
+  "ui_stat_3": [
+   202900,
+   2204
+  ],
+  "ui_learn_1": [
+   205104,
+   6524
+  ],
+  "ui_learn_2": [
+   211628,
+   6092
+  ],
+  "ui_learn_3": [
+   217720,
+   6092
+  ],
+  "ui_equip_1": [
+   223812,
+   4580
+  ],
+  "ui_equip_2": [
+   228392,
+   4148
+  ],
+  "ui_equip_3": [
+   232540,
+   3932
+  ],
+  "ui_potion_1": [
+   236472,
+   5876
+  ],
+  "ui_potion_2": [
+   242348,
+   3716
+  ],
+  "ui_potion_3": [
+   246064,
+   5228
+  ],
+  "ui_coin_1": [
+   251292,
+   3500
+  ],
+  "ui_coin_2": [
+   254792,
+   3716
+  ],
+  "ui_coin_3": [
+   258508,
+   3932
+  ],
+  "ui_gift_1": [
+   262440,
+   3932
+  ],
+  "ui_gift_2": [
+   266372,
+   4364
+  ],
+  "ui_gift_3": [
+   270736,
+   4148
+  ],
+  "ui_step_1": [
+   274884,
+   4148
+  ],
+  "ui_step_2": [
+   279032,
+   3932
+  ],
+  "ui_step_3": [
+   282964,
+   3932
+  ],
+  "ui_clue_1": [
+   286896,
+   6308
+  ],
+  "ui_clue_2": [
+   293204,
+   7604
+  ],
+  "ui_clue_3": [
+   300808,
+   6524
+  ],
+  "ui_oath_1": [
+   307332,
+   7820
+  ],
+  "ui_oath_2": [
+   315152,
+   8468
+  ],
+  "ui_oath_3": [
+   323620,
+   9332
+  ],
+  "ui_levelup_1": [
+   332952,
+   9116
+  ],
+  "ui_levelup_2": [
+   342068,
+   9332
+  ],
+  "ui_levelup_3": [
+   351400,
+   9332
+  ],
+  "sk_frost_A_1": [
+   360732,
+   6092
+  ],
+  "sk_frost_A_2": [
+   366824,
+   6524
+  ],
+  "sk_frost_A_3": [
+   373348,
+   5876
+  ],
+  "sk_frost_B_1": [
+   379224,
+   4796
+  ],
+  "sk_frost_B_2": [
+   384020,
+   5228
+  ],
+  "sk_frost_B_3": [
+   389248,
+   6092
+  ],
+  "sk_thunder_A_1": [
+   395340,
+   3068
+  ],
+  "sk_thunder_A_2": [
+   398408,
+   3284
+  ],
+  "sk_thunder_A_3": [
+   401692,
+   1988
+  ],
+  "sk_thunder_B_1": [
+   403680,
+   4148
+  ],
+  "sk_thunder_B_2": [
+   407828,
+   6740
+  ],
+  "sk_thunder_B_3": [
+   414568,
+   4148
+  ],
+  "sk_arcane_B_1": [
+   418716,
+   5012
+  ],
+  "sk_arcane_B_2": [
+   423728,
+   5444
+  ],
+  "sk_arcane_B_3": [
+   429172,
+   5444
+  ],
+  "sk_tech_A_1": [
+   434616,
+   6308
+  ],
+  "sk_tech_A_2": [
+   440924,
+   6308
+  ],
+  "sk_tech_A_3": [
+   447232,
+   6308
+  ],
+  "sk_tech_B_1": [
+   453540,
+   4580
+  ],
+  "sk_tech_B_2": [
+   458120,
+   3716
+  ],
+  "sk_tech_B_3": [
+   461836,
+   4148
+  ]
+ },
+ "sha256": {
+  "sk_slash_1": "33f185a87773ccb7907d671f462e8ad1288d17c56b45328463e8006133c65f60",
+  "sk_slash_2": "b5dc18745cdebb78e0024f7f8714736d3a6fd1c96c5ba3a10d67d7e4ee8cc141",
+  "sk_slash_3": "c21d27e5343e31bfcfb61111b2f0323d5005796eeb4304f5c183897cc13c3b80",
+  "sk_thrust_1": "41f640af3f279be22c42dc7de3f8276013d2c8f8220fa9b4628e06680252158b",
+  "sk_thrust_2": "a62f1df33b877cbef8fa9c88bec5d9cadb3cf2f4d2e2b3ebc2f682a0c266afc2",
+  "sk_thrust_3": "c5400b5da876828464fa581727e4263ebad21ed4f5d3b4a2256286c70184f201",
+  "sk_heavy_1": "cfa4c8062f52590307fcf830c81565bda554569cdb2b61f92ad356cd1d97a703",
+  "sk_heavy_2": "3543e5c66703bd39d0c6d53a41ccb36c909518d8255458cad2d4e788066e3ed0",
+  "sk_heavy_3": "a1bbcdf92c18a5c9f9764d51378b062c6731097fb94fef76e400cb7b11e3a666",
+  "sk_flame_1": "9d6c2ce3ac93ca0c26480b30cc3016d916fb38155719fac9251ca46f91358771",
+  "sk_flame_2": "b6be3057e375394e1f46a8dfeda1a32286ec9b66b8a007916ab5a7e0d9bf4a24",
+  "sk_flame_3": "6cac20a1024c3b894a3df9fc09e7137e3a4757764586f998acefeaec9fc15a3f",
+  "sk_guard_1": "74d1f4a94b19ebadd07fdf296f82ac3013f39d263deefccd50b0adad4e1d3791",
+  "sk_guard_2": "ab1e953d0b2379e8331aacdaf8fe3989e04b5eece22ddcdf23e5b5e8f2e5847c",
+  "sk_guard_3": "6f52c2a9fda1c2eaf51eed6ae9c2bca59ab0f937200c3373d813fe21d9d6d59e",
+  "sk_holy_1": "e424549b9ab3bee6561d205be7432701b6490de1e921f7e03742f6746fc7cc29",
+  "sk_holy_2": "c0b115afee6664a19da69a7fd04b55015a7e73efbac8ebc622b0664086493e4e",
+  "sk_holy_3": "b90b84bc00275d91ad5bfb77b13a290342bec7b0f9c87fc1f5ff74cc6cbe101e",
+  "sk_heal_1": "d97181f61423a808ff938b241f43f2b997ccf6290fa2a195ac34d7484b15eaf4",
+  "sk_heal_2": "bee1ea9f64087197278e5db1d8176c9581d33c9da977f794de5f29abbc3faafe",
+  "sk_heal_3": "dd276d84c9f05dff3baad60f453508fd1c98d0087194f9c69c534560a0e7f853",
+  "sk_summon_1": "7baab485321ae7c7a26e9b2cccd083b83ba5ff04f0fd5f0198111250cb5e6774",
+  "sk_summon_2": "4231a27d3aef8e03b5366a0037d4f7997e21d38f99983d8924f8a98a630525f0",
+  "sk_summon_3": "e7ff1ac6865290ce65721c270962c568b9c4a27ac9edfcdf262be57c2b1c5d84",
+  "sk_shadow_1": "a78d99989600109e7d990e5fe431760ccaaf8ac73b1a3692af187327b8a1d9ca",
+  "sk_shadow_2": "c71ce0d8a1178921f4b8ea0af3fabb8b47b6a856e3e2ac53f59bae00f2ed9969",
+  "sk_shadow_3": "8441db16334a0b1e1fded64eea1e1edc8ac1b2a01b74d77c2eefda1a61391bf1",
+  "sk_time_1": "55947df1b9224be795bf79604316171d8f3a59a377990c141d87b886c7191d16",
+  "sk_time_2": "8b2e148337af12273c5cad9dcb53dc440b8c016d9d735dc79e3d52f39a5205b4",
+  "sk_time_3": "1da5455fe6d7e5a9ad3668c7374171e146e0745021f1115d190d4c2ec5d33165",
+  "sk_charm_1": "4e41423718817e4b5e1ad8dbd6a5fae99cbbf6e986c7e4cd522bc576861c09a9",
+  "sk_charm_2": "fd5c764544ba6284c18882ef4fd7712d4fb9a60aa2c69d0bc4e643a48459efb1",
+  "sk_charm_3": "9ac0fe5101ee914fa5b2ab2e9d377b0a2cd3aae8aca8abd4b997740a3107b4f1",
+  "ui_tab_1": "4591d360d3a0dcc049724452e5519de31fa9df2e6cbbbab3905b2bcfe022cfae",
+  "ui_tab_2": "959f49b043708b363eff10a1be32b59fb2ca296517d38dd179ede3577e40450d",
+  "ui_tab_3": "7b6e252e27579935216e0958e647dea650d1d60e4ca46b839045f70d60fb7d07",
+  "ui_select_1": "355f088a7f69ba60edd5632be4c4bc68c47db91a0e178e2b0a099c2a00322cff",
+  "ui_select_2": "3b95d0d92778885976d25f3330bdfb58405f2649dfcba46f53557312b84bc110",
+  "ui_select_3": "573e7afec72e6ce007bd4ec75b84bea9d96830484116332a44eb7f562e66e90b",
+  "ui_stat_1": "b9736df751aab621d6bafebfdeefc7765c35670b3d4c2f2ce6322d1cecabcb42",
+  "ui_stat_2": "1d793eaea12e485675b549716dff1208b6d761579b33be6f2fffebc0a51bc586",
+  "ui_stat_3": "082ceb3a1d9ca8f3349baf2d6f042d2f003892e09349ea6df9a7b21baea38898",
+  "ui_learn_1": "ab616d7ceadf9c289b216b943844bb14b864e60e2606e188c2e83ff03bc8c32e",
+  "ui_learn_2": "d6bcbb266c12bce1114a2f5d68603016ad952226b334bff7ff40f2ebb9ea6408",
+  "ui_learn_3": "e1d9ea34e6e5e60a54589e7ba3a5e1d113f056f7be3ea259bbd139cfc1e2b6c9",
+  "ui_equip_1": "dfbc979a917de64af378c83cb2d255723c3bd600966639b775394f518d570643",
+  "ui_equip_2": "7c47556d1dcd959589a042a4fa9a26693a67c64c0507d008c4faac146983658f",
+  "ui_equip_3": "7cdc87f13cc7e3fd4fd4a084a3b709a4b4a82a675a5c1e984b256adf6d50739e",
+  "ui_potion_1": "61930d5282df1be3c9bdffc2e61ea1e1da9bba1fa307b0e4429aeea51435b0a5",
+  "ui_potion_2": "aa8db090d7cc222ed2dc3531d0201fa8d9bccf9e8ab1c67fd089cca94d1f472b",
+  "ui_potion_3": "468e06d1558e4e0c4bfbea2349ea487543c3988c913df866fbc06d757cdfd07b",
+  "ui_coin_1": "9d75f7b5e8db736596f1cf63a8194f5622aceed1e5ad93a319e25918c51b7006",
+  "ui_coin_2": "84ab712b401ef50339f24e5fda91a25c48aa953e287f20f8df78b8581469f42c",
+  "ui_coin_3": "66db84715d18f6dc645038f375d75aa8259e06aa6cf956adcae981109416ad53",
+  "ui_gift_1": "6b04ad3176c45fe94c9000d446c6c942117b9504f11a1084a9c4fc8cdd7d90e8",
+  "ui_gift_2": "7d3c52d5706f82f4173cdb1a7534b5e13e5f7db41294b4281be9392af2e5d9c9",
+  "ui_gift_3": "73240d81b9fbeb1f2fae88f75938d73434853b3b95aebbaca1ce0b452fbbebf1",
+  "ui_step_1": "1bb17a1a00b41efbcf2046d78b3249cd49b95b5c015c44ff2d2ad90ad573174f",
+  "ui_step_2": "211695a9a631349d440259aac6818a8b09893f9579d982e40df88831100425bc",
+  "ui_step_3": "2bf50d720f4cddada812dc81f000261fc30f8bd988d0ac51bbd7364005a7b63b",
+  "ui_clue_1": "9459a8023001913a60a9b98e73b934eb7a939cfdb9505c1472d9e7998b132c69",
+  "ui_clue_2": "a209a1dfdc777da02a331937cdbee0a3938ef417b65303d04f8a505d56d5767a",
+  "ui_clue_3": "59bcd3a48eeb2102ab06774be71d2856195eefdafe648acf6b3b55cc57e32668",
+  "ui_oath_1": "a2cb1c99d8650a7ae84996bb568ec8cd78a4b00961467b0518a33e4c2decb47f",
+  "ui_oath_2": "13956b3203e6fb3f7b7862d21f2a54fecee73f0f14105ed55e90e674c61d7997",
+  "ui_oath_3": "3e110d03adbe2ae57832d6212d4014cb288e24f3d1669f96ee401381f49cac74",
+  "ui_levelup_1": "93c12c0e182729c65572f5e7509d2a01a7ee82f85a91bec7e66159689feca4d9",
+  "ui_levelup_2": "6811626c9e932d6ac52412f60999076fd9b847d46044ce13484ddb733132b8ea",
+  "ui_levelup_3": "d227c3c6c5ab6a6ba6cf20ecc3ac9587692df86a10c51ad49ffb451e45dc1fc8",
+  "sk_frost_A_1": "1247824a0c80c3c554768708d00f3692429fc373c78a110cd5c5b4ed56ea6637",
+  "sk_frost_A_2": "79995c437030237b9968e3bcaabca994bf7766d58d94d5cde38d5f64f876010c",
+  "sk_frost_A_3": "1cafc3dc54e079edb9c5030127a0d8c2ba046775c4bc239849b68073dae8f6ca",
+  "sk_frost_B_1": "13f252c2931d6b51a0e8a7e0b7c8d2786345ad3d505e5c13f635d758fea0716e",
+  "sk_frost_B_2": "1546846bce34fd6c4c78f89fc893e61aa84142fc01a6d285fd25e0be69454edc",
+  "sk_frost_B_3": "f8be8261c3ec9b0ed73d6c428a4437135519f29352c20b3ea4f2158098167908",
+  "sk_thunder_A_1": "6a0f3f60429c3f9325554be7aa9cc645967c3f5be89e7b2792ab103160c235cf",
+  "sk_thunder_A_2": "3f0d83d97ab8f24c650fdd325fd94e021fe7bf075efc43c7e65091dce49f5f21",
+  "sk_thunder_A_3": "43e573f0b94673301ff7cf1c94502a05ef5120bd338228b54d66703becec0d5e",
+  "sk_thunder_B_1": "0a56fa488c40f2eea0655b3d389e9b380d8f4842949ea0766d7a5da850178e20",
+  "sk_thunder_B_2": "a8bf7203b2c6d88e788dab4aeaee072a3219b7a6ae3d58cc9263bcc87574b80d",
+  "sk_thunder_B_3": "eb440747703803abc7c5d76b830690656d560b61a170dd040d519332876ef940",
+  "sk_arcane_B_1": "10e29cfd7be7ce6f55da1d7f76007d9a2cfbb08403c4f3b6282b6d328ff6712f",
+  "sk_arcane_B_2": "e143f38ff88569e066b027858a72fe2c55fd1924f42ef6ec87044f940cc0f86e",
+  "sk_arcane_B_3": "c4cc9c59b099b34e15a312e197e363f6b06bb1e7d867302211bb941a90627e6f",
+  "sk_tech_A_1": "9971ebd4a583343f38b0a00b404fc73fbe8c49dc9fdd11cc5f15bf0a8ba3ffba",
+  "sk_tech_A_2": "24e0dc24af622339c8b22bf10637e1a107ce5a68366b2782c958d17534a6dc87",
+  "sk_tech_A_3": "8f7087ce6fd56480dcaf1e5218e27a7e289ed65635d4171268f46ab846c5baf2",
+  "sk_tech_B_1": "9d029354e6fdb3202454c4c637b792414b466747362d31e94d4cadd6c89e6625",
+  "sk_tech_B_2": "be10ecb2b1845881f93cbcb87a572a2eeb1bc8ada89df0c8332fff4cef8932f5",
+  "sk_tech_B_3": "c20f0e2b87b6ab16fe5e58d7c05f903d41e3d63ca8277e5220422e2779d47506"
+ }
+}
